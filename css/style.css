@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: black;
+    color: purple;
+}
+ol {
+    background-color: black;
+    border: 2px solid purple;
+    padding: 30px;
+    width: 250px;
+    margin-bottom: 40px;
+}
+ul {
+    background-color: black;
+    border: 2px solid purple;
+    padding: 30px;
+    width: 250px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
